@@ -1,0 +1,6 @@
+fastapi
+spacy
+matplotlib
+uvicorn
+numpy
+python-multipart
