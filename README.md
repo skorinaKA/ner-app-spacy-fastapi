@@ -1,4 +1,4 @@
-ner-app-spacy-fastapi
+### ner-app-spacy-fastapi
 
 #### Описание
 
@@ -17,3 +17,11 @@ docker build -t ner-app .
 docker run -p 8000:8000 ner-app
 
 Открываем <http://localhost:8000/>
+
+
+#### Пример работы приложения:
+
+<img width="553" height="348" alt="image" src="https://github.com/user-attachments/assets/9ebfbef3-7141-49d3-b2a1-638b3bdac45c" />
+
+
+<img width="554" height="419" alt="image" src="https://github.com/user-attachments/assets/cf5a02d7-6090-4d2f-bd47-e3b796e94fc3" />
